@@ -38,4 +38,22 @@ The chatbot supports multiple file formats such as `.txt`, `.pdf`, `.docx`, and 
 ---
 
 ## 🧩 Folder Structure
+Course-Notes-Chatbot/
+├── code/
+│ ├── init.py
+│ ├── chatbot.py # Main chatbot logic (RAG pipeline)
+│ ├── config.py # Configuration and settings
+│ ├── document_loader.py # Handles loading of PDFs, DOCX, TXT, etc.
+│
+├── course_notes/
+│ └── sample_ml_notes.txt # Example AI+ML notes
+│
+├── vector_store/ # Stores FAISS index data
+│
+├── streamlit_app.py # Streamlit-based user interface
+├── run_chatbot.py # CLI entry point (optional)
+├── requirements.txt # Python dependencies
+├── README.md # Project documentation (this file)
+└── .venv/
+
 
