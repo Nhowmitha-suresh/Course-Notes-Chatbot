@@ -1,0 +1,275 @@
+Artificial Intelligence & Machine Learning Notes
+🧠 Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is the branch of computer science that aims to create machines capable of performing tasks that normally require human intelligence.
+It includes areas like learning, reasoning, problem-solving, perception, and language understanding.
+
+Objectives of AI
+
+To create systems that can learn and adapt.
+
+To simulate human thought processes and decision-making.
+
+To enhance automation and improve problem-solving efficiency.
+
+Applications of AI
+
+Expert Systems
+
+Natural Language Processing (NLP)
+
+Robotics and Automation
+
+Computer Vision
+
+Speech Recognition
+
+Self-driving Vehicles
+
+🧩 Types of Artificial Intelligence
+1. Based on Functionality
+
+Reactive Machines – Basic AI that reacts to inputs (e.g., Deep Blue Chess System).
+
+Limited Memory – Uses past experiences to inform future decisions (e.g., Self-driving cars).
+
+Theory of Mind – Understands human emotions and social interactions (still under research).
+
+Self-aware AI – Future AI with human-like consciousness and self-awareness.
+
+2. Based on Capabilities
+
+Narrow AI (Weak AI) – Performs a specific task (e.g., Siri, Alexa).
+
+General AI (Strong AI) – Can perform any intellectual task a human can do.
+
+Super AI – Surpasses human intelligence; theoretical concept.
+
+🔍 AI Problem Solving Techniques
+1. State Space Representation
+
+Represents all possible states and actions of a problem as a graph or tree.
+
+2. Search Techniques
+
+Uninformed (Blind) Search:
+
+Breadth-First Search (BFS)
+
+Depth-First Search (DFS)
+
+Uniform Cost Search
+
+Informed (Heuristic) Search:
+
+Best-First Search
+
+A* Algorithm (uses cost + heuristic)
+
+Hill Climbing
+
+3. Game Playing
+
+AI uses strategies like Minimax and Alpha-Beta Pruning to make decisions in competitive environments.
+
+🧮 Knowledge Representation
+
+Knowledge representation is the method used to organize and structure information so that a computer can use it effectively.
+
+Methods
+
+Semantic Networks – Represents relationships between concepts.
+
+Frames – Data structures representing stereotyped situations.
+
+Production Rules – IF-THEN rules used in expert systems.
+
+Logic-based Representation – Propositional and Predicate Logic.
+
+⚙️ Reasoning in AI
+1. Deductive Reasoning
+
+Draws logically certain conclusions from general rules.
+
+2. Inductive Reasoning
+
+Infers general rules from specific examples.
+
+3. Abductive Reasoning
+
+Infers the most likely explanation for given observations.
+
+🧑‍⚕️ Expert Systems
+
+Expert systems are computer programs that emulate the decision-making ability of human experts.
+
+Components
+
+Knowledge Base – Stores domain knowledge.
+
+Inference Engine – Applies logic to derive conclusions.
+
+User Interface – Allows user interaction.
+
+Examples: MYCIN (medical diagnosis), DENDRAL (chemical analysis).
+
+📚 Machine Learning Overview
+
+Machine Learning (ML) is a subfield of AI that enables computers to learn patterns from data and make predictions without being explicitly programmed.
+
+Types of Machine Learning
+
+Supervised Learning
+
+Learns from labeled data.
+
+Algorithms: Linear Regression, SVM, Decision Trees.
+
+Unsupervised Learning
+
+Works with unlabeled data.
+
+Algorithms: K-Means, PCA, DBSCAN.
+
+Reinforcement Learning
+
+Agent learns through trial and error with rewards and penalties.
+
+🧩 Supervised Learning Algorithms
+1. Linear Regression
+
+Predicts continuous values based on a linear relationship.
+
+2. Logistic Regression
+
+Used for binary classification problems.
+
+3. Decision Trees
+
+Splits data into branches to make predictions.
+
+4. Random Forest
+
+An ensemble of decision trees to improve accuracy.
+
+5. Support Vector Machines (SVM)
+
+Finds the best boundary between data points of different classes.
+
+🌐 Unsupervised Learning Algorithms
+1. K-Means Clustering
+
+Groups data points into clusters based on similarity.
+
+2. Hierarchical Clustering
+
+Builds a tree of clusters (dendrogram).
+
+3. Principal Component Analysis (PCA)
+
+Reduces data dimensionality while retaining variance.
+
+🧠 Reinforcement Learning
+
+Reinforcement Learning (RL) involves an agent that interacts with an environment to achieve a goal.
+It receives rewards or penalties based on its actions.
+
+Core Components
+
+Agent – Learner or decision maker.
+
+Environment – Where the agent operates.
+
+Action – What the agent does.
+
+Reward – Feedback for the action.
+
+Policy – Strategy the agent follows.
+
+Example: Training robots to walk or play games.
+
+⚖️ Evaluation Metrics
+
+Accuracy – Correct predictions / total predictions.
+
+Precision – True positives / (True positives + False positives).
+
+Recall – True positives / (True positives + False negatives).
+
+F1 Score – Harmonic mean of precision and recall.
+
+ROC Curve – Measures classifier performance.
+
+🧰 Key ML Concepts
+
+Overfitting – Model fits training data too well, fails to generalize.
+
+Underfitting – Model too simple to learn the data patterns.
+
+Bias-Variance Tradeoff – Balancing model complexity vs generalization.
+
+Gradient Descent – Optimization algorithm for minimizing loss functions.
+
+Feature Engineering – Selecting and transforming input variables.
+
+🤖 Neural Networks
+
+Artificial Neural Networks (ANNs) are computing systems inspired by biological neurons.
+
+Structure
+
+Input Layer – Accepts input features.
+
+Hidden Layers – Process data through weighted connections.
+
+Output Layer – Produces final predictions.
+
+Learning Process
+
+Uses backpropagation and gradient descent to adjust weights.
+
+📈 Deep Learning
+
+Deep Learning is a subset of ML using multi-layer neural networks.
+
+Popular Architectures
+
+Convolutional Neural Networks (CNNs) – Used for image processing.
+
+Recurrent Neural Networks (RNNs) – Used for sequential data (e.g., speech, text).
+
+Long Short-Term Memory (LSTM) – Handles long-term dependencies in data.
+
+💡 Applications of AI & ML
+
+Speech and Voice Recognition
+
+Image and Face Detection
+
+Natural Language Processing (Chatbots, Translation)
+
+Medical Diagnosis and Healthcare
+
+Self-driving Vehicles
+
+Fraud Detection and Cybersecurity
+
+Recommendation Systems (YouTube, Netflix, Amazon)
+
+🧩 Future of AI & ML
+
+Integration with IoT and Big Data
+
+Generative AI (Text, Image, and Video generation)
+
+AI in Education and Personalized Learning
+
+Ethical AI and Responsible Machine Learning
+
+Quantum Machine Learning
+
+📖 Conclusion
+
+Artificial Intelligence and Machine Learning together form the foundation of modern intelligent systems.
+While AI focuses on mimicking human cognition, ML empowers systems to learn from experience.
+Both domains continue to revolutionize industries by enabling automation, decision-making, and intelligent behavior.
